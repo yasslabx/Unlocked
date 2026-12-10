@@ -32,3 +32,6 @@
 Diseño móvil primero, bajo coste, privacidad por defecto, accesibilidad y progresión no compulsiva.
 
 **Estado:** borrador inicial, pendiente de decisiones del fundador.
+
+## Preferencias de diseño confirmadas (2026-12-10)
+La pantalla inicial será el mapa interactivo. La interfaz debe ser simple, estética e intuitiva. Se explorará la personalización por temas (retro, aesthetic, videojuego y otros); no hay paleta ni diseño base aprobados todavía.
