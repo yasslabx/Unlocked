@@ -15,3 +15,6 @@
 **Solicitud a Claude cuando intervenga:** leer estos documentos y revisar críticamente la propuesta; sugerir riesgos técnicos concretos en lugar de comenzar a programar sin tarea asignada.
 
 **Siguiente paso:** cerrar el alcance de MVP con el fundador y diseñar el flujo funcional inicial.
+
+## 2026-12-10 · ChatGPT · Handoff 002
+El fundador confirma que la aplicación debe abrir directamente el mapa interactivo, pero rechaza el diseño y la paleta de la propuesta A. Quiere explorar varias identidades visuales personalizables. Próximo paso: validar una estructura visual y después los estilos; no implementar todavía una estética definitiva ni asumir que Mediterranean está aprobado.
