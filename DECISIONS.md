@@ -21,3 +21,11 @@
 - Método de verificación de visitas.
 - Diseño visual y nombre definitivo.
 - Alcance exacto del MVP.
+
+## D-004 · Entrada directa al mapa
+**Decisión:** la aplicación abre directamente el mapa interactivo, sin dashboard intermedio.
+**Estado:** confirmado por el fundador.
+
+## D-005 · Dirección visual
+**Decisión:** interfaz simple, estética e intuitiva. La propuesta visual A y su paleta no han sido aceptadas. El fundador quiere explorar temas personalizables (retro, aesthetic, videojuego y otros) con navegación coherente.
+**Estado:** mapa inicial confirmado; estilo base, paleta y alcance del sistema de temas pendientes de validación.
