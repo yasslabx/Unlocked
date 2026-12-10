@@ -29,3 +29,7 @@
 ## D-005 · Dirección visual
 **Decisión:** interfaz simple, estética e intuitiva. La propuesta visual A y su paleta no han sido aceptadas. El fundador quiere explorar temas personalizables (retro, aesthetic, videojuego y otros) con navegación coherente.
 **Estado:** mapa inicial confirmado; estilo base, paleta y alcance del sistema de temas pendientes de validación.
+
+## D-006 · Navegación provisional
+**Decisión:** cinco pestañas: Mapa, Aventuras, Colección, Progreso y Perfil. El mapa es la entrada inicial. El fundador acepta esta estructura como punto de partida, sujeta a cambios. El último boceto minimalista mejora la estructura, pero el mapa y la interfaz aún no convencen del todo; la estética, paleta y diseño definitivo siguen abiertos.
+**Estado:** provisional, revisar tras el prototipo.
