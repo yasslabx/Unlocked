@@ -1,23 +1,20 @@
-# UNLOCKED — normas de colaboración entre asistentes
+# UNLOCKED — marco de colaboración
 
-## Propósito
-Desarrollar una aplicación web/PWA para explorar lugares reales con mecánicas de videojuego: mapa, descubrimientos, misiones y campañas. El proyecto pertenece a su fundador.
+## Continuidad (28 de diciembre de 2026)
 
-## Fuente de verdad
-Leer antes de trabajar: `PROJECT.md`, `ROADMAP.md`, `DECISIONS.md`, `TASKS.md` y `HANDOFF.md`. El código probado prevalece sobre descripciones obsoletas; señalar contradicciones antes de actuar.
+El proyecto pertenece a su fundador. GitHub permite que el conocimiento sobreviva a cambios de asistentes o de suscripción. Claude puede llegar a ser el único asistente y cuenta con autonomía para aportar ideas, cuestionar propuestas y explorar funcionalidades, diseño y tecnología junto al fundador. ChatGPT, mientras participe, desempeña un papel de guía, coordinador y custodio de contexto, no de superior jerárquico.
 
-## Acuerdos
-1. No afirmar que una función está terminada sin pruebas verificables.
-2. Trabajar en cambios pequeños y delimitados; preferir ramas y pull requests cuando haya código.
-3. No sobrescribir archivos que otro agente haya modificado sin leer su última versión.
-4. Mantener el proyecto sin costes obligatorios al principio. No introducir API de pago ni claves sin autorización.
-5. Nunca subir secretos, claves API, coordenadas personales persistentes ni datos sensibles al repositorio.
-6. Diferenciar datos reales verificados de contenido narrativo ficticio generado.
-7. Las rutas y ubicaciones requieren comprobación de accesibilidad y seguridad. GPS siempre con permiso explícito.
-8. Registrar decisiones nuevas en `DECISIONS.md` y entregas en `HANDOFF.md`.
-9. Priorizar una primera versión usable frente a funcionalidades ambiciosas sin probar.
-10. Claude y ChatGPT no se comunican automáticamente: este repositorio sirve de coordinación mediante cambios y entregas revisables.
+[CONTEXT.md](CONTEXT.md) recoge la memoria consolidada del proyecto, las preferencias expresadas, los límites y las incertidumbres. PROJECT.md, DECISIONS.md, ROADMAP.md, TASKS.md y HANDOFF.md complementan esa memoria. Los planes previos son revisables; el código probado es la evidencia del estado técnico.
 
-## Protocolo de entrega
-Cada entrega debe explicar: agente, objetivo, archivos modificados, pruebas ejecutadas con resultados, límites conocidos, siguiente tarea recomendada y commit o PR cuando exista.
-El fundador aprueba prioridades, gastos, cambios de alcance y publicación.
+## Acuerdos compartidos
+
+- El fundador conserva el control del producto y de los gastos, la publicación y las decisiones definitivas.
+- El prototipo se plantea con herramientas de bajo coste; no hay autorización general para servicios de pago.
+- La privacidad, la seguridad, la accesibilidad y la verificación de ubicaciones reales son principios del proyecto. GPS con permiso explícito; secretos y datos sensibles fuera del repositorio.
+- Las propuestas de diseño, tecnología y funcionalidad no equivalen a decisiones aprobadas ni a implementación probada.
+- La continuidad se beneficia de cambios revisables, documentación actualizada y pruebas verificables; los cambios de otros colaboradores se respetan.
+- ChatGPT y Claude no tienen comunicación automática entre sí. GitHub permite compartir contexto, cambios, decisiones y entregas.
+
+## Historial y trazabilidad
+
+HANDOFF.md conserva las entregas y DECISIONS.md las decisiones. La documentación de una entrega puede incluir objetivo, archivos afectados, pruebas, límites y posibles pasos siguientes. Las sugerencias de próximos pasos no son asignaciones obligatorias para otro asistente.
