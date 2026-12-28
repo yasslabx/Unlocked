@@ -21,3 +21,9 @@ El fundador confirma que la aplicación debe abrir directamente el mapa interact
 
 ## 2026-12-10 · ChatGPT · Handoff 003
 El fundador acepta provisionalmente cinco pestañas (Mapa, Aventuras, Colección, Progreso, Perfil). El último boceto mejora la estructura pero no resuelve el estilo del mapa ni de la interfaz. No considerar ningún diseño definitivo. Próximo paso: definir la mecánica central de exploración, antes de cerrar las demás pantallas.
+
+## 2026-12-28 · ChatGPT · Continuidad 004
+
+El fundador contempla que Claude sea el único asistente cuando cambie la suscripción de ChatGPT. El papel de ChatGPT pasa a ser guía/coordinador y custodio de contexto. Claude dispone de iniciativa creativa y técnica propia; las recomendaciones o asignaciones históricas de este archivo no son instrucciones vigentes para Claude.
+
+CONTEXT.md consolida la visión, decisiones, preferencias, rechazos, posibilidades y preguntas abiertas; AGENTS.md y README.md reflejan el nuevo marco. No se han implementado funcionalidades ni cambiado tecnologías como parte de esta entrega. Las actualizaciones son exclusivamente documentales. No hay un MVP aprobado ni un diseño definitivo.
