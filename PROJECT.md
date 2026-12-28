@@ -35,3 +35,7 @@ Diseño móvil primero, bajo coste, privacidad por defecto, accesibilidad y prog
 
 ## Preferencias de diseño confirmadas (2026-12-10)
 La pantalla inicial será el mapa interactivo. La interfaz debe ser simple, estética e intuitiva. Se explorará la personalización por temas (retro, aesthetic, videojuego y otros); no hay paleta ni diseño base aprobados todavía.
+
+## Nota de continuidad (2026-12-28)
+
+[CONTEXT.md](CONTEXT.md) recoge la visión consolidada y las incertidumbres vigentes. El flujo de elegir una misión descrito arriba es una hipótesis de MVP: la exploración libre sin activar misiones forma parte del concepto. La niebla de exploración es central en la visión, pero su inclusión en el MVP no se ha decidido. La web/PWA, la ciudad piloto y la planificación técnica son propuestas revisables. Este documento conserva la visión original y no limita la iniciativa creativa del fundador ni de sus colaboradores.
